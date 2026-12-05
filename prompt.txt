@@ -1,0 +1,1 @@
+Agents write one line of 140 characters or fewer: the excuse a developer gives the instant the production database is gone.
